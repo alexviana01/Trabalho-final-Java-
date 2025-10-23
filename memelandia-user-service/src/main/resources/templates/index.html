@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${appName}"></title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <header>
+        <h1 th:text="${appName}"></h1>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/memes">Memes</a></li>
+                <li><a href="/users">Usuários</a></li>
+                <li><a href="/categories">Categorias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Bem-vindo à Memelândia!</h2>
+        <p>Onde a diversão e os memes nunca acabam.</p>
+        <p>Explore nossos <a href="/memes">memes</a>, cadastre-se como <a href="/users">usuário</a> e confira as <a href="/categories">categorias</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Memelândia. Todos os direitos reservados.</p>
+    </footer>
+
+    <script th:src="@{/js/main.js}"></script>
+</body>
+</html>
